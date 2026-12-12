@@ -1,0 +1,101 @@
+$ lean --version
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+exit 0
+da1ec284d2cf5e6897e5e9a4c5b8b10ab30e5461c67ec1dc5520b058589b9cee Basic.lean
+24bc137e57965f101c214fe741c3a086af0ac273e31c1c0ee1842ee7e52fc122 Period.lean
+02b428f1bc0813a5fc9898ae6421bfbd8dcf7c86de3236c1cbc0d78adbf652ac Ward.lean
+6ce6a43f2168eab63f6520fbd23cc946bb018fd44a36ee4a65e8ee3d4526c539 Expansion.lean
+1fd38f85e0579e37c243f9347e29ee08101853be1d140276d571f3696f995437 Coverage.lean
+a923fc2b3aca528c9ae906a3688ea680930a675ae3c5eb502eb937dd08512132 Game.lean
+bdadebe52fb3eee52cc9cc4716619ed7504b55f4d79194c5d824169b5218cf44 Sharp.lean
+9246738f3951c5fe29eb2b5cbb3904daf1544ee875a097eccdeee6dfa8630eff Classification.lean
+ef47347641942c0203a47f0bfe7ff7630fa768d11eb42ec41fbd2032d8500771 Maki.lean
+9dc54531ab9ba39765a06a826303cfe6a3b013591eac9a2eb94aca11931fd380 Recognition.lean
+3c75f418f45c3ae2dccac5b01e99e25aa61ae8d571ece83d63b7ba8119633165 Prefixes.lean
+202ff52ebcf851f87d8f7d20d3d5436ae3783393891b6e1f886178541e06c8b9 Results.lean
+057b8889bbaeceed7a845cfd289194d037177ef3359377155ccd47ef8401eb08 Audit.lean
+Source screen passed. Clean compilation of 13 modules.
+$ lean -o Basic.olean Basic.lean
+exit 0
+$ lean -o Period.olean Period.lean
+exit 0
+$ lean -o Ward.olean Ward.lean
+exit 0
+$ lean -o Expansion.olean Expansion.lean
+exit 0
+$ lean -o Coverage.olean Coverage.lean
+exit 0
+$ lean -o Game.olean Game.lean
+exit 0
+$ lean -o Sharp.olean Sharp.lean
+exit 0
+$ lean -o Classification.olean Classification.lean
+exit 0
+$ lean -o Maki.olean Maki.lean
+exit 0
+$ lean -o Recognition.olean Recognition.lean
+exit 0
+$ lean -o Prefixes.olean Prefixes.lean
+exit 0
+$ lean -o Results.olean Results.lean
+exit 0
+$ lean -o Audit.olean Audit.lean
+'Band.sg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.mex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.span_pos' depends on axioms: [propext, Quot.sound]
+'Band.Params.g_add_span' depends on axioms: [propext, Quot.sound]
+'Band.Params.triple_pos' depends on axioms: [propext, Quot.sound]
+'Band.Params.band_pos' depends on axioms: [propext, Quot.sound]
+'Band.Params.four_pos' depends on axioms: [propext, Quot.sound]
+'Band.Params.initial_zero' depends on axioms: [propext, Quot.sound]
+'Band.Params.force_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.outcome_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.sg_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.band_sg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.four_sg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.triple_sg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.triple_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.core_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.positive_options' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.allowed_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.allowed_iff_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.allowed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.sg_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.maki_max_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.maki_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.triple_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.maki_not_reflexive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.maki_examples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.period_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.outcome_period_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.grundy_period_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.prefix_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.least_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.triple_break' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.no_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.identifies_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.sufficient_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.exact_at_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.exact_at_testBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.unbounded_testBounds' depends on axioms: [propext, Quot.sound]
+'Band.Params.interior_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.all_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.ward_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.zero_prefix_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.early_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.dropWindow_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.dropLast_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.nonadditive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.preperiod_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.transition' depends on axioms: [propext, Quot.sound]
+'Band.Params.selected_sums' depends on axioms: [propext, Quot.sound]
+'Band.Params.ward_case_II' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.Params.flammenkamp_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+PASS: 51 public theorems and 2 definitions. Axiom allowlist: ['Classical.choice', 'Quot.sound', 'propext']
+$ leanchecker --fresh --verbose Results
+replaying Results with --fresh
+exit 0
+PASS: fresh replay of Results and its transitive imports.
